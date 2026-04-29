@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home</title>
+  <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+  <div class="screen">
+    <header class="screen-header home">
+      <h1>Today</h1>
+      <div class="date">Wednesday, 29 April</div>
+    </header>
+
+    <ul class="task-list">
+      <li class="task-item">
+        <input type="checkbox" class="task-checkbox" id="t1">
+        <label class="task-content" for="t1">
+          <span class="task-title">Review design spec</span>
+          <span class="task-meta">10am</span>
+        </label>
+      </li>
+      <li class="task-item">
+        <input type="checkbox" class="task-checkbox" id="t2" checked>
+        <label class="task-content" for="t2">
+          <span class="task-title">Morning standup</span>
+          <span class="task-meta">9:30am</span>
+        </label>
+      </li>
+      <li class="task-item">
+        <input type="checkbox" class="task-checkbox" id="t3">
+        <label class="task-content" for="t3">
+          <span class="task-title">Write spec for to-do app</span>
+        </label>
+      </li>
+      <li class="task-item">
+        <input type="checkbox" class="task-checkbox" id="t4" checked>
+        <label class="task-content" for="t4">
+          <span class="task-title">Coffee with Alex</span>
+          <span class="task-meta">8am</span>
+        </label>
+      </li>
+      <li class="task-item">
+        <input type="checkbox" class="task-checkbox" id="t5">
+        <label class="task-content" for="t5">
+          <span class="task-title">Plan tomorrow</span>
+          <span class="task-meta">Before EOD</span>
+        </label>
+      </li>
+      <li class="task-item">
+        <input type="checkbox" class="task-checkbox" id="t6">
+        <label class="task-content" for="t6">
+          <span class="task-title">Pick up groceries</span>
+        </label>
+      </li>
+    </ul>
+
+    <a class="fab" href="add-task.html" aria-label="Add task">+</a>
+  </div>
+</body>
+</html>
